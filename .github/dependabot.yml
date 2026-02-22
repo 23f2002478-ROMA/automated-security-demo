@@ -1,0 +1,8 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"  # root of the repo
+    schedule:
+      interval: "weekly"  # check for updates once a week
+    commit-message:
+      prefix: "deps"
